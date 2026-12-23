@@ -1,18 +1,18 @@
-# Analiza parcului auto electric în România (2025)
+# Electric Vehicle Fleet Analysis in Romania (2025)
 
-Analiză de statistică descriptivă realizată în Excel pe un parc total de **70.197 de vehicule electrice** (dintre care **60.896 autoturisme**, reprezentând **~0,70%** din parc).
+Descriptive statistics analysis built in Excel covering a total fleet of **70,197 electric vehicles** (including **60,896 passenger cars**, representing **~0.70%** of the total fleet).
 
-## Obiective
-- Analiza structurii și a ponderii autoturismelor electrice în totalul vehiculelor.
-- Calcularea cotelor de piață (inclusiv reperul **Dacia: 26,61%**).
-- Evaluarea indicatorilor de dispersie pe județe, comparând rezultatele **cu și fără outlier-ul București** (**36%** din total).
-- Construirea unui tablou de sumar cu grafice și comparații între valorile absolute și ponderea în parcul fiecărui județ.
+## Objectives
+- Analyze the structure and share of electric passenger cars within total vehicles.
+- Calculate market shares (including the **Dacia: 26.61%** benchmark).
+- Evaluate county-level dispersion metrics, comparing results **with and without the Bucharest outlier** (**36%** of the total).
+- Build a summary dashboard with charts and comparisons between absolute counts and each county's fleet share.
 
-## Instrumente folosite
-- **Microsoft Excel**: tabele pivot, calcule de cote de piață, indicatori de dispersie, grafice comparative
-- **Statistică descriptivă**: analiză de repartiție și tratarea valorilor extreme (outliers)
+## Tools Used
+- **Microsoft Excel**: pivot tables, market share calculations, dispersion metrics, comparative charts
+- **Descriptive Statistics**: distribution analysis and outlier handling
 
-## Rezultate cheie
-- **Volum:** 70.197 vehicule electrice (60.896 autoturisme, ~0,70% din parc).
-- **Concentrare:** Bucureștiul reprezintă ~36% din total, influențând vizibil dispersia la nivel național.
-- **Lider de piață menționat în analiză:** Dacia (26,61%).
+## Key Findings
+- **Volume:** 70,197 electric vehicles (60,896 passenger cars, ~0.70% of the total fleet).
+- **Concentration:** Bucharest accounts for ~36% of the total, noticeably affecting national dispersion.
+- **Market leader noted in the analysis:** Dacia (26.61%).
